@@ -41,8 +41,8 @@ void main(){
     color = mix(color,atmosphereColor,fresnel * atmosphereDayMix);
 
     //water color
-    float waterMask = smoothstep(4.05,5.0, dayTexture.b);
-    float waterStrength = waterMask * dayMix;
+    // float waterMask = smoothstep(4.05,5.0, dayTexture.b);
+    // float waterStrength = waterMask * dayMix;
 
     //specular
     vec3 reflection = reflect(-uSunDirection,normal);
@@ -51,7 +51,7 @@ void main(){
     specular = pow(specular,32.0);
     specular *= specularCloudsColor.r;
     vec3 specularColor = mix(vec3(1.0),atmosphereColor,fresnel);
-    color += specular * specularColor * waterStrength;
+    color += specular * specularColor;
 
     gl_FragColor = vec4(color,1.0);
     #include <tonemapping_fragment>

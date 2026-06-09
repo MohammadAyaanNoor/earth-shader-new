@@ -9,13 +9,13 @@ import GUI from 'lil-gui';
 const gui = new GUI();
 
 const textureLoader = new THREE.TextureLoader();
-const earthDay = textureLoader.load('../static/earth/day.jpg');
+const earthDay = textureLoader.load('/earth/day.jpg');
 earthDay.colorSpace = THREE.SRGBColorSpace;
 earthDay.anisotropy = 8
-const earthNight = textureLoader.load('../static/earth/night.jpg');
+const earthNight = textureLoader.load('/earth/night.jpg');
 earthNight.colorSpace = THREE.SRGBColorSpace;
 earthNight.anisotropy =8
-const cloudTexture = textureLoader.load('../static/earth/specularClouds.jpg');
+const cloudTexture = textureLoader.load('/earth/specularClouds.jpg');
 cloudTexture.anisotropy = 8
 
 
